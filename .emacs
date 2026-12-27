@@ -7,6 +7,7 @@
 ;;;;  - Common Lisp (via SLIME)
 ;;;;  - OCaml
 ;;;;  - Haskell
+;;;;  - Scheme
 ;;;;  - Markdown
 ;;;;
 ;;;;  Prereqs:
@@ -98,6 +99,9 @@
 ;; remove ugly GUI toolbar
 (tool-bar-mode -1)
 
+;; remove the scroll bar
+(customize-set-variable 'scroll-bar-mode nil)
+
 ;; enable smoother scrolling
 (setq pixel-scroll-mode t)
 
@@ -155,6 +159,10 @@
 ;; set SBCL for Common Lisp/SLIME usage
 (when (string= system-type "darwin") ; use Homebrew on macOS
   (setq inferior-lisp-program "/opt/homebrew/bin/sbcl"))
+
+;; setup cmuscheme mode and set interpreter to Chicken Scheme for Scheme
+(autoload 'run-scheme "cmuscheme" "Run an inferior Scheme" t)
+(setq scheme-program-name  "/opt/homebrew/bin/csi")
 
 ;; set Markdown processor
 (when (string= system-type "darwin") ; use Homebrew on macOS
