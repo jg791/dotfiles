@@ -84,7 +84,6 @@
 (use-package highlight-indent-guides) ; minor mode for showing indent levels - see config under "UI" below
 (use-package all-the-icons-dired) ; adds icon set for dired-sidebar
 (use-package dired-subtree) ; adds intuitive tree-like behavior for dired-sidebar
-(use-package rainbow-delimiters) ; highlight and colorize delimiters based on depth - see config under "UI" below
 (use-package slime) ; Superior Lisp Interaction Mode for Emacs (Common Lisp)
 (use-package neocaml) ; modern OCaml mode, replaces tuareg-mode
 (use-package haskell-mode) ; Haskell language mode
@@ -132,9 +131,6 @@
 
 ;; start column number from 1 instead of 0, to make it consistent
 (setq column-number-indicator-zero-based nil)
-
-;; Configure rainbow-delimiters, for coloring delimiters based on depth
-;(add-hook 'lisp-mode-hook 'rainbow-delimiters-mode) ; add to Lisp modes
 
 ;; Configure highlight-indent-guides minor mode, for showing indentation levels visually
 (add-hook 'prog-mode-hook 'highlight-indent-guides-mode) ; add to all programming modes
