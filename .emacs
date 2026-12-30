@@ -116,7 +116,7 @@
 (setopt mode-line-compact 'long)
 
 ;; load theme
-(load-theme 'monokai-pro-ristretto)
+(load-theme 'monokai-pro-classic)
 
 ;; load font
 (add-to-list 'default-frame-alist '(font . "JetBrains Mono-12"))
@@ -134,7 +134,7 @@
 (setq column-number-indicator-zero-based nil)
 
 ;; Configure rainbow-delimiters, for coloring delimiters based on depth
-(add-hook 'lisp-mode-hook 'rainbow-delimiters-mode) ; add to Lisp modes
+;(add-hook 'lisp-mode-hook 'rainbow-delimiters-mode) ; add to Lisp modes
 
 ;; Configure highlight-indent-guides minor mode, for showing indentation levels visually
 (add-hook 'prog-mode-hook 'highlight-indent-guides-mode) ; add to all programming modes
