@@ -2,6 +2,7 @@
 
 ## .emacs (GNU Emacs 29+)
 ![Preview of .emacs setup](preview.png)
+![Preview 2 of .emacs setup](preview2.png)
 
 A fast, clean, ready-to-use config. Drop it into your `~/` directory (after following install instructions) and it should work.
 
@@ -11,8 +12,9 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
 * Automatically installs all necessary packages on first boot.
 * Adds lots of "sane defaults" to Emacs to compete with modern editors such as Sublime and VSCode:
   - automatically (with prompt) install syntax highlighting grammars for new programming languages
+  - optional sidebar for navigation (toggle with `C-x C-n`)
   - automatically reflect changes in the buffer when a file gets modified on disk
-  - save your last location in a buffer between sessions
+  - saves your last location in a buffer between sessions
   - typing over a selection deletes and replaces that text block
   - optional file navigation sidebar
   - render and preview Markdown
@@ -37,7 +39,6 @@ See the "INSTALL" section in the `.emacs` top level comment.
 I intentionally avoid doing this automatically to keep the system stable, as well as fast on startup.
 
 ### Keyboard Setup
-
 I do not remap keys, as I run a [Happy Hacking Keyboard](https://hhkeyboard.us/) that works perfectly with Emacs. If you don't have such a luxury, I would recommend remapping the useless Caps Lock key to "Ctrl" (`C-`).
 
 ### Future Updates
