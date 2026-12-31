@@ -24,7 +24,7 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
 * Clean, default themeing:
   - Zenburn theme
   - JetBrains Mono font
-  - Config plit into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
+  - Config split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
 
 ### Install
 See the "INSTALL" section in the `.emacs` top level comment.
