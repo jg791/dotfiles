@@ -31,6 +31,7 @@ See the "INSTALL" section in the `.emacs` top level comment.
   
 ### Keeping Packages Up-to-Date
 `M-x package-refresh-contents`
+
 `M-x list-packages`, then `U`
 
 I intentionally avoid doing this automatically to keep the system stable, as well as fast on startup.
