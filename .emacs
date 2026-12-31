@@ -34,6 +34,7 @@
 ;;;;        a language. Simply hit 'y'. You won't be prompted again.
 ;;;;
 ;;;;    KEEPING PACKAGES UP TO DATE:
+;;;;      M-x package-refresh-contents
 ;;;;      M-x list-packages, then "U"
 ;;;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -172,10 +173,10 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 ;; load and install custom theme library
-(use-package zenburn-theme)
+(use-package dracula-theme)
 
 ;; set editor theme after install
-(load-theme 'zenburn t)
+(load-theme 'dracula t)
 
 ;; set the font
 (add-to-list 'default-frame-alist '(font . "JetBrains Mono-12"))
