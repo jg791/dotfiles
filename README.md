@@ -29,12 +29,10 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
   - Config split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
 
 ### Install
-See the "INSTALL" section in the `.emacs` top level comment.
+See the "INSTALL" section in the `.emacs` top-level comment.
   
 ### Keeping Packages Up-to-Date
-`M-x package-refresh-contents`
-
-`M-x list-packages`, then `U`
+See "KEEPING PACKAGES UP TO DATE" in `.emacs` top-level comment.
 
 I intentionally avoid doing this automatically to keep the system stable, as well as fast on startup.
 
