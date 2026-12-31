@@ -17,14 +17,14 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
   - optional file navigation sidebar
   - render and preview Markdown
   - git file support
-* Includes SLIME for Common Lisp support out of the box.
-* Additional functional programming support: Haskell, OCaml and Scheme (via Chicken Scheme)
-* Clean, default usable UI:
-  - Zenburn theme
-  - JetBrains Mono font
-  - Split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
   - Explicit indentation levels à la Sublime
   - Always shows line numbers on the lefthand side of the screen
+* Includes SLIME for Common Lisp support out of the box.
+* Additional functional programming support: Haskell, OCaml and Scheme (via Chicken Scheme)
+* Clean, default themeing:
+  - Zenburn theme
+  - JetBrains Mono font
+  - Config plit into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
 
 ### Install
 See the "INSTALL" section in the `.emacs` top level comment.
