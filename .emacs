@@ -75,7 +75,7 @@
 ;; initialize packages
 (package-initialize)
 
-;; build package archives for install
+;; build package archives for install - further updates done manually
 (unless package-archive-contents
   (package-refresh-contents))
 
