@@ -29,3 +29,16 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
 ### Install
 See the "INSTALL" section in the `.emacs` top level comment.
   
+### Keeping Packages Up-to-Date
+`M-x package-refresh-contents`
+`M-x list-packages`, then `U`
+
+I intentionally avoid doing this automatically to keep the system stable, as well as fast on startup.
+
+### Keyboard Setup
+
+I do not remamp keys, as I run a [Happy Hacking Keyboard](https://hhkeyboard.us/) that works perfectly with Emacs. If you don't have such a luxury, I would recommend remapping the useless Caps Lock key to "Ctrl" (`C-`).
+
+### Future Updates
+This is subject to change as I find something new I like or want to change, which is likely tomorrow.
+![Scientifcally-accurate image on a correct Emacs setup](meme.jpg)
