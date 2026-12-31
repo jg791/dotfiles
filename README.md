@@ -21,7 +21,7 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
   - Always shows line numbers on the lefthand side of the screen
 * Includes SLIME for Common Lisp support out of the box.
 * Additional functional programming support: Haskell, OCaml and Scheme (via Chicken Scheme)
-* Clean, default themeing:
+* Clean, default theming:
   - Dracula theme
   - JetBrains Mono font
   - Config split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
@@ -38,8 +38,8 @@ I intentionally avoid doing this automatically to keep the system stable, as wel
 
 ### Keyboard Setup
 
-I do not remamp keys, as I run a [Happy Hacking Keyboard](https://hhkeyboard.us/) that works perfectly with Emacs. If you don't have such a luxury, I would recommend remapping the useless Caps Lock key to "Ctrl" (`C-`).
+I do not remap keys, as I run a [Happy Hacking Keyboard](https://hhkeyboard.us/) that works perfectly with Emacs. If you don't have such a luxury, I would recommend remapping the useless Caps Lock key to "Ctrl" (`C-`).
 
 ### Future Updates
 This is subject to change as I find something new I like or want to change, which is likely tomorrow.
-![Scientifcally-accurate image on a correct Emacs setup](meme.jpg)
+![Scientifically-accurate image on a correct Emacs setup](meme.jpg)
