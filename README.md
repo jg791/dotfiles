@@ -22,7 +22,7 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
 * Includes SLIME for Common Lisp support out of the box.
 * Additional functional programming support: Haskell, OCaml and Scheme (via Chicken Scheme)
 * Clean, default themeing:
-  - Zenburn theme
+  - Dracula theme
   - JetBrains Mono font
   - Config split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
 
