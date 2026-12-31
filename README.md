@@ -15,7 +15,6 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
   - save your last location in a buffer between sessions
   - typing over a selection deletes and replaces that text block
   - optional file navigation sidebar
-  - explicit indentation levels à la Sublime
   - render and preview Markdown
   - git file support
 * Includes SLIME for Common Lisp support out of the box.
@@ -24,6 +23,8 @@ A fast, clean, ready-to-use config. Drop it into your `~/` directory (after foll
   - Zenburn theme
   - JetBrains Mono font
   - Split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
+  - Explicit indentation levels à la Sublime
+  - Always shows line numbers on the lefthand side of the screen
 
 ### Install
 See the "INSTALL" section in the `.emacs` top level comment.

@@ -3,24 +3,24 @@
 ;;;;
 ;;;; Batteries-included modern editor setup. Requires Emacs 29+.
 ;;;;
-;;;; INSTALL:
-;;;;  1. Install programming language prereqs:
-;;;;    i.   SBCL
-;;;;    ii.  Chicken Scheme
-;;;;    iii. Glasgow Haskell Compiler (GHC) via GHCup
-;;;;  2. Install external tools:
-;;;;    i.   Pandoc (for Markdown)
-;;;;    ii.  ispell (for spelling correction)
-;;;;  3. Install font:
-;;;;    i.   JetBrains Mono (https://www.jetbrains.com/lp/mono/)
-;;;;  4. Place this file in your homedir (~/ on *nix and macOS)
-;;;;  5. Set up external dependency paths under "External Program Dependencies"
-;;;;   i.    Contains default setup for macOS + Homebrew
-;;;;  6. Clean up and prepare your home directory:
-;;;;    i.   [!] WARNING: ERASES EXISTING EMACS CONFIG.
-;;;;    ii.  $ rm ~/.emacs
-;;;;    iii. $ rm -rf ~/.emacs.d/
-;;;;    iv.  $ touch ~/.emacs.custom.el
+;;;;    INSTALL:
+;;;;      1. Install programming languages:
+;;;;         i.   SBCL
+;;;;         ii.  Chicken Scheme
+;;;;         iii. Glasgow Haskell Compiler (GHC) via GHCup
+;;;;      2. Install external tools:
+;;;;         i.   Pandoc (for Markdown)
+;;;;         ii.  ispell (for spelling correction)
+;;;;      3. Install font:
+;;;;         i.   JetBrains Mono (https://www.jetbrains.com/lp/mono/)
+;;;;      4. Place this file in your homedir (~/ on *nix and macOS)
+;;;;      5. Set up "External Program Dependencies" below for your system
+;;;;         i.    Contains default setup for macOS + Homebrew
+;;;;      6. Clean up and prepare your home directory:
+;;;;         i.   [!] WARNING: ERASES EXISTING EMACS CONFIG.
+;;;;         ii.  $ rm ~/.emacs
+;;;;         iii. $ rm -rf ~/.emacs.d/
+;;;;         iv.  $ touch ~/.emacs.custom.el
 ;;;;
 ;;;;    NOTES ON FIRST RUN:
 ;;;;    - You may be prompted to "trust" the theme (hit 'y')
@@ -28,10 +28,13 @@
 ;;;;    - You may see first-time compile warnings. They can be ignored.
 ;;;;
 ;;;;    NOTES ON LANGUAGE GRAMMARS:
-;;;;    - This setup uses tree-sitter (Emacs' built-in variant)
-;;;;    - tree-sitter requires a language grammar for each language it parses
-;;;;    - You will be prompted to download a grammar the first time you use
-;;;;      a language. Simply hit 'y'. You won't be prompted again.
+;;;;      - This setup uses tree-sitter (Emacs' built-in variant)
+;;;;      - tree-sitter requires a new grammar for each programming language
+;;;;      - You will be prompted to download a grammar the first time you use
+;;;;        a language. Simply hit 'y'. You won't be prompted again.
+;;;;
+;;;;    KEEPING PACKAGES UP TO DATE:
+;;;;      M-x list-packages, then "U"
 ;;;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
@@ -72,8 +75,9 @@
 ;; initialize packages
 (package-initialize)
 
-;; refresh package archives
-(package-refresh-contents)
+;; build package archives for install
+(unless package-archive-contents
+  (package-refresh-contents))
 
 ;; make sure use-package is installed, then require it
 (unless (package-installed-p 'use-package)
