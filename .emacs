@@ -15,7 +15,7 @@
 ;;;;         i.   JetBrains Mono (https://www.jetbrains.com/lp/mono/)
 ;;;;      4. Place this file in your homedir (~/ on *nix and macOS)
 ;;;;      5. Set up "External Program Dependencies" below for your system
-;;;;         i.    Contains default setup for macOS + Homebrew
+;;;;         i.   Contains default setup for macOS + Homebrew
 ;;;;      6. Clean up and prepare your home directory:
 ;;;;         i.   [!] WARNING: ERASES EXISTING EMACS CONFIG.
 ;;;;         ii.  $ rm ~/.emacs
@@ -226,7 +226,7 @@
 ;;;; Language/Tool Specific Setup
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-;; setup cmuscheme mode and set interpreter to Chicken Scheme for Scheme
+;; setup cmuscheme mode
 (autoload 'run-scheme "cmuscheme" "Run an inferior Scheme" t)
 
 ;; add GHCup bin/ directory to the path, so it can find our Haskell tooling
