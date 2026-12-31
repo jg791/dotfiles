@@ -23,7 +23,7 @@
 ;;;;    iv.  $ touch ~/.emacs.custom.el
 ;;;;
 ;;;;    NOTES ON FIRST RUN:
-;;;;    - You will be prompted to "trust" the theme (hit 'y')
+;;;;    - You may be prompted to "trust" the theme (hit 'y')
 ;;;;    - It will take a moment to install all the packages for the first time
 ;;;;    - You may see first-time compile warnings. They can be ignored.
 ;;;;
@@ -141,7 +141,7 @@
   (add-hook 'prog-mode-hook 'highlight-indent-guides-mode) ; add to all programming modes
   (setq highlight-indent-guides-method 'bitmap) ; use dots, similar to Sublime
   (setq highlight-indent-guides-responsive 'top) ; light up the current highlighted block's indent guide brighter than the rest
-  (setq highlight-indent-guides-delay 0)) ; update guides instantly - remove default "delay")
+  (setq highlight-indent-guides-delay 0)) ; update guides instantly - remove default "delay"
 
 (use-package slime) ; Superior Lisp Interaction Mode for Emacs (Common Lisp)
 (use-package neocaml) ; modern OCaml mode, replaces tuareg-mode
