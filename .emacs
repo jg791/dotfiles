@@ -1,27 +1,26 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;;; .emacs - Jeff Griffin
 ;;;;
-;;;; Batteries-included programming editor setup. Requires Emacs 29+.
+;;;; Batteries-included modern editor setup. Requires Emacs 29+.
 ;;;;
-;;;; Has special plugins to work with:
-;;;;  - Common Lisp (+ SLIME)
-;;;;  - OCaml
-;;;;  - Haskell
-;;;;  - Scheme
-;;;;  - Markdown
-;;;;
-;;;;  PREREQS TO INSTALL:
-;;;;   - SBCL
-;;;;   - Chicken Scheme
-;;;;   - ispell
-;;;;   - Pandoc
-;;;;   - Glasgow Haskell Compiler (GHC) via GHCup
-;;;;   - JetBrains Mono Font (https://www.jetbrains.com/lp/mono/)
-;;;;
-;;;;   BEFORE FIRST STARTUP:
-;;;;   - $ rm ~/.emacs.custom.el
-;;;;   - $ rm -rf ~/.emacs.d/
-;;;;   - $ touch ~/.emacs.custom.el
+;;;; INSTALL:
+;;;;  1. Install programming language prereqs:
+;;;;    i.   SBCL
+;;;;    ii.  Chicken Scheme
+;;;;    iii. Glasgow Haskell Compiler (GHC) via GHCup
+;;;;  2. Install external tools:
+;;;;    i.   Pandoc (for Markdown)
+;;;;    ii.  ispell (for spelling correction)
+;;;;  3. Install font:
+;;;;    i.   JetBrains Mono (https://www.jetbrains.com/lp/mono/)
+;;;;  4. Place this file in your homedir (~/ on *nix and macOS)
+;;;;  5. Set up external dependency paths under "External Program Dependencies"
+;;;;   i.    Contains default setup for macOS + Homebrew
+;;;;  6. Clean up and prepare your home directory:
+;;;;    i.   [!] WARNING: ERASES EXISTING EMACS CONFIG.
+;;;;    ii.  $ rm ~/.emacs
+;;;;    iii. $ rm -rf ~/.emacs.d/
+;;;;    iv.  $ touch ~/.emacs.custom.el
 ;;;;
 ;;;;    NOTES ON FIRST RUN:
 ;;;;    - You will be prompted to "trust" the theme (hit 'y')
@@ -165,14 +164,20 @@
 (setopt delete-selection-mode t)
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;;;; Color Scheme (split out for easier configuration)
+;;;; Color Scheme + Font (split out for easier configuration)
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-(use-package zenburn-theme) ; load and install custom theme library
-(load-theme 'zenburn t) ; set editor theme
+;; load and install custom theme library
+(use-package zenburn-theme)
+
+;; set editor theme after install
+(load-theme 'zenburn t)
+
+;; set the font
+(add-to-list 'default-frame-alist '(font . "JetBrains Mono-12"))
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;;;; UI Setup
+;;;; Additional UI Setup
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 ;; turn off unnecessary Emacs splash screen
@@ -196,9 +201,6 @@
 
 ;; shrink the modeline if it's longer than the current window
 (setopt mode-line-compact 'long)
-
-;; Load font
-(add-to-list 'default-frame-alist '(font . "JetBrains Mono-12"))
 
 ;; set linespacing
 (add-to-list 'default-frame-alist '(line-spacing . 0.2))

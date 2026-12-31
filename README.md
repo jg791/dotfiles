@@ -1,20 +1,30 @@
 # .dotfiles
 
-## .emacs
+## .emacs (GNU Emacs 29+)
 ![Preview of .emacs setup](preview.png)
 
-A fast, clean, ready-to-use config for macOS. Drop it into your `~/` directory (after installing the prereqs in the header) and it should work.
+A fast, clean, ready-to-use config. Drop it into your `~/` directory (after following install instructions) and it should work.
 
+### Features
 * Short (< 250 LOC)
 * Lines of code are clearly commented. Easy to customize.
-* Centered around functional programming (Lisp, OCaml, Haskell) but can be easily adapted to other languages.
-  - Defaults to SBCL for Common Lisp
-  - Defaults to Chicken Scheme for Scheme
-  - Defaults to GHC for Haskell
-* Style inspired by Sublime Text, VSCode and other "modern" editors:
-  - file navigation sidebar
-  - cleanly denotes indentation levels
-  - automatically picks up files as they change on disk
-  - easily work with Markdown and git
-* Automatically installs all necessary packages.
+* Automatically installs all necessary packages on first boot.
+* Adds lots of "sane defaults" to Emacs to compete with modern editors such as Sublime and VSCode:
+  - automatically (with prompt) install syntax highlighting grammars for new programming languages
+  - automatically reflect changes in the buffer when a file gets modified on disk
+  - save your last location in a buffer between sessions
+  - typing over a selection deletes and replaces that text block
+  - optional file navigation sidebar
+  - explicit indentation levels à la Sublime
+  - render and preview Markdown
+  - git file support
+* Includes SLIME for Common Lisp support out of the box.
+* Additional functional programming support: Haskell, OCaml and Scheme (via Chicken Scheme)
+* Clean, default usable UI:
+  - Zenburn theme
+  - JetBrains Mono font
+  - Split into a separate section ("Color Scheme + Font") to make switching themes/fonts a breeze
+
+### Install
+See the "INSTALL" section in the `.emacs` top level comment.
   
