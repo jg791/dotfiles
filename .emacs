@@ -1,7 +1,7 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;;;; .emacs - Jeff Griffin
+;;;;    .emacs - Jeff Griffin
 ;;;;
-;;;; Batteries-included modern editor setup. Requires Emacs 29+.
+;;;;    Batteries-included modern editor setup. Requires Emacs 29+.
 ;;;;
 ;;;;    INSTALL:
 ;;;;      1. Install programming languages:
