@@ -157,7 +157,7 @@
   :ensure t
   :init (doom-modeline-mode 1))
 
-(use-package nerd-icons) ; install nerd icons for dired and modeline
+(use-package nerd-icons) ; install Nerd icons for dired and doom-modeline
 (use-package slime) ; Superior Lisp Interaction Mode for Emacs (Common Lisp)
 (use-package neocaml) ; modern OCaml mode, replaces tuareg-mode
 (use-package haskell-mode) ; Haskell language mode
@@ -214,26 +214,25 @@
 (setopt frame-resize-pixelwise t)
 (setopt window-resize-pixelwise t)
 
-;; shrink the modeline if it's longer than the current window
-(setopt mode-line-compact 'long)
-
 ;; set linespacing
 (add-to-list 'default-frame-alist '(line-spacing . 0.2))
 
 ;; display line numbers on lefthand side of the screen
 (global-display-line-numbers-mode)
 
-;; display column number (in addition to existing line number) on the modeline
-(setq column-number-mode 1)
-
-;; start column number from 1 instead of 0, to make it consistent
-(setq column-number-indicator-zero-based nil)
-
 ;; use maximum syntax highlighting for tree-sitter
 (setq treesit-font-lock-level 4)
 
 ;; make sure maximum syntax highlighting is applied when not using tree-sitter
 (setq font-lock-maximum-decoration t)
+
+;; modeline config
+(setq doom-modeline-vcs-max-length 15) ; set max version control length
+(setq doom-modeline-vcs-display-function #'doom-modeline-vcs-name) ; display version control branch
+(setq column-number-indicator-zero-based nil) ; start columns from 1
+(setq doom-modeline-column-zero-based nil) ; start columns from 1
+(setq column-number-mode t) ; show column numbers in modeline
+(setq doom-modeline-position-column-line-format '("%l:%c")) ; set line/column number format
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;;; Language/Tool Specific Setup
