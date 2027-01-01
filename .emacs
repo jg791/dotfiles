@@ -11,8 +11,10 @@
 ;;;;      2. Install external tools:
 ;;;;         i.   Pandoc (for Markdown)
 ;;;;         ii.  ispell (for spelling correction)
-;;;;      3. Install font:
+;;;;      3. Install fonts:
 ;;;;         i.   JetBrains Mono (https://www.jetbrains.com/lp/mono/)
+;;;;         ii.  Nerd Icon Fonts (https://www.nerdfonts.com/)
+;;;;              - Alternatively, run M-x nerd-icons-install-fonts
 ;;;;      4. Place this file in your homedir (~/ on *nix and macOS)
 ;;;;      5. Set up "External Program Dependencies" below for your system
 ;;;;         i.   Contains default setup for macOS + Homebrew
