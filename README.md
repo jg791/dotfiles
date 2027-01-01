@@ -7,7 +7,7 @@
 A fast, clean, ready-to-use config. Drop it into your `~/` directory (after following install instructions) and it should work.
 
 ### Features
-* Short (< 250 LOC)
+* Short (< 300 LOC including comments)
 * Lines of code are clearly commented. Easy to customize.
 * Automatically installs all necessary packages on first boot.
 * Adds lots of "sane defaults" to Emacs to compete with modern editors such as Sublime and VSCode:
