@@ -114,7 +114,9 @@
     (setq dired-use-ls-dired nil)))
 
 ;; adds icon set for dired-sidebar
-(use-package all-the-icons-dired)
+(use-package nerd-icons-dired
+  :hook
+  (dired-mode . nerd-icons-dired-mode))
 
 ;; adds intuitive tree-like behavior for dired-sidebar
 (use-package dired-subtree)
@@ -148,6 +150,12 @@
   (setq highlight-indent-guides-responsive 'top) ; light up the current highlighted block's indent guide brighter than the rest
   (setq highlight-indent-guides-delay 0)) ; update guides instantly - remove default "delay"
 
+;; Add better modeline (from Spacemacs/Doom Emacs)
+(use-package doom-modeline
+  :ensure t
+  :init (doom-modeline-mode 1))
+
+(use-package nerd-icons) ; install nerd icons for dired and modeline
 (use-package slime) ; Superior Lisp Interaction Mode for Emacs (Common Lisp)
 (use-package neocaml) ; modern OCaml mode, replaces tuareg-mode
 (use-package haskell-mode) ; Haskell language mode
@@ -218,6 +226,9 @@
 
 ;; start column number from 1 instead of 0, to make it consistent
 (setq column-number-indicator-zero-based nil)
+
+;; use maximum syntax highlighting for tree-sitter
+(setq treesit-font-lock-level 4)
 
 ;; make sure maximum syntax highlighting is applied when not using tree-sitter
 (setq font-lock-maximum-decoration t)
