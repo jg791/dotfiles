@@ -178,6 +178,9 @@
 ;; typing while having a selection highlighted replaces the selection
 (setopt delete-selection-mode t)
 
+;; use "true" filenames when visiting a symbolic link
+(setq find-file-visit-truename t)
+
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;;; Color Scheme + Font (split out for easier configuration)
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
