@@ -236,6 +236,7 @@
 (setq doom-modeline-column-zero-based nil) ; start columns from 1
 (setq column-number-mode t) ; show column numbers in modeline
 (setq doom-modeline-position-column-line-format '("%l:%c")) ; set line/column number format
+(setq doom-modeline-buffer-file-name-style 'truncate-nil) ; display full filename
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;;; Language/Tool Specific Setup
